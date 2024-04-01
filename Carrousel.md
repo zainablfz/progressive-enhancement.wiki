@@ -80,7 +80,7 @@ section {
         scroll-snap-type: x mandatory;
       }
 
-
+```
 
 ## 5.1 CSS Test
 
