@@ -107,10 +107,10 @@ Als enhancement heb ik hier de scroll-snap-type toegevoegd voor een betere scrol
 
 Ik heb de carrousel op verschillende (oude) browsers getest, waarbij het bij allebei de content goed laat zien. De CSS verschilt bij beide zoals de buttons anders worden weergegeven, maar dit is niet erg. 
 
-### Firefox (oude versie)
+### Firefox (v11.5)
 <img width="983" alt="Scherm­afbeelding 2024-04-01 om 19 40 46" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/d7034379-4336-4ff3-bedf-ef966e4a631a">
 
-### Chrome (oude versie)
+### Windows XP | Firefox (v47.0)
 <img width="983" alt="Scherm­afbeelding 2024-04-01 om 19 41 21" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/2ba6007d-ff22-47ad-8c2d-0d8126cdf24c">
 
 ### Chrome (mijn laptop)
