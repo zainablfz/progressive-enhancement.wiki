@@ -81,3 +81,11 @@ Als enhancement heb ik de `summary` / `details[open]` een styling gegeven; `padd
 
 
 # 7 Enhanced Test
+
+<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 26 07" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/5b71296e-424f-4030-a245-c39c1e07901d">
+
+<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 21 15" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/0c4ecbbd-33ce-47a4-8aee-3d3399944ab1">
+
+<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 27 43" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/dcff9f8b-89bc-4c8f-af7f-52ab2c279cb8">
+
+
