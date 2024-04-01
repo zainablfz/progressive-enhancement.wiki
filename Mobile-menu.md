@@ -12,8 +12,23 @@ De core functionaliteit is het in en uit kunnen klappen van een hamburger menu.
 
 # 3. Core functionality: HTML
 
-De HTML bestaat uit een `nav`, die overigens al is gegeven. Hierbij heb ik een `<a>` element bij toegevoegd om het menu te openen
+De HTML bestaat uit een `nav`, die overigens al is gegeven. Hierbij heb ik een `<a>` element bij toegevoegd om het menu te openen.
 
+``` HTML
+<nav id="menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="faq.html">Veelgestelde vragen</a></li>
+          <li><a href="switch.html">Switch control</a></li>
+          <li><a href="menu.html">Mobiel menu</a></li>
+          <li><a href="rating.html">Rating</a></li>
+          <li><a href="carrousel.html">Carrousel</a></li>
+          <li><a href="pickers.html">Favorieten picker</a></li>
+          <li><a href="tabs.html">Tabbladen</a></li>
+          <li><a href="file.html">File image upload met preview</a></li>
+        </ul>
+
+```
 
 ## 3.1 HTML Test
 
