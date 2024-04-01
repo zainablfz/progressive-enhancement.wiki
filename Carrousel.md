@@ -113,6 +113,8 @@ Ik heb de carrousel op verschillende (oude) browsers getest, waarbij het bij all
 ### Chrome (oude versie)
 <img width="983" alt="Scherm­afbeelding 2024-04-01 om 19 41 21" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/2ba6007d-ff22-47ad-8c2d-0d8126cdf24c">
 
+### Chrome (mijn laptop)
+
 In mijn browser wordt de scrollbar alsnog getoond, omdat mijn browserversie te oud is (oops 😵‍💫), dit is niet erg, omdat de carrousel het nog doet en ik de inhoud kan lezen (core functionality).
 
 <img width="1169" alt="Scherm­afbeelding 2024-04-01 om 19 41 50" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/329e1b47-3657-4f75-98b9-b6907a241f87">
