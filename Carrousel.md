@@ -97,7 +97,7 @@ section {
 
 ```
 
-Als enhancement heb ik hier de scroll-snap-type toegevoegd voor een betere scroll-functie. 
+Als enhancement heb ik hier de scroll-snap-type toegevoegd voor een betere scroll-functie. Hierbij wordt de scrollbar niet getoond als de browserversie dit support. 
 
 ## 7 Enhanced Test
 
