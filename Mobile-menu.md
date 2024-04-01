@@ -143,3 +143,7 @@ nav:target + main {
 
 ## 7 Enhanced Test
 
+<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 28 09" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/0d9926c7-89a3-4f5e-b21d-074712012f32">
+<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 24 55" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/dd53cff5-2f59-4aa1-ad87-8adba677c4eb">
+<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 26 24" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/df616ec2-a164-4d0c-976f-7259e604484d">
+
