@@ -54,7 +54,50 @@ Ik heb de HTML getest in Firefox en dit zag er uit zoals het zou moeten.
 
 # 5. CSS
 
+Bij de tweede laag heb ik basic css styling toegepast. 
+
+``` CSS
+
+article {
+        font-style: italic;
+        font-weight: bold;
+        font-size: 3em;
+        margin-block: 3em;
+        padding: 3em;
+        text-align: center;
+        background: var(--yellow);
+        width: 30em;
+        flex: 30em 0 0;
+        width: 70vw;
+        flex-basis: 70vw;
+        scroll-snap-align: center;
+        margin-bottom: 0;
+      }
+
+section {
+        display: flex;
+        overflow: auto;
+        scroll-snap-type: x mandatory;
+      }
+
+
+
 ## 5.1 CSS Test
 
-# 6 Enhanced Test
+
+
+# 6 Progressive Enhancement
+
+``` CSS
+      @supports (scrollbar-width: none) {
+        section {
+          scrollbar-width: none;
+        }
+      }
+
+```
+
+Als enhancement heb ik hier de scroll-snap-type toegevoegd voor een betere scroll-functie. 
+
+## 7 Enhanced Test
 
