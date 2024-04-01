@@ -82,10 +82,9 @@ Als enhancement heb ik de `summary` / `details[open]` een styling gegeven; `padd
 
 # 7 Enhanced Test
 
-<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 26 07" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/5b71296e-424f-4030-a245-c39c1e07901d">
 
-<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 21 15" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/0c4ecbbd-33ce-47a4-8aee-3d3399944ab1">
-
-<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 27 43" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/dcff9f8b-89bc-4c8f-af7f-52ab2c279cb8">
+<img width="375" alt="Scherm­afbeelding 2024-04-01 om 19 45 00" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/d585ee00-40f8-4340-ab7c-f83b13b25d62">
+<img width="983" alt="Scherm­afbeelding 2024-04-01 om 19 44 46" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/f138cc7f-72ab-4339-a9cd-186d3e4c1d8b">
+<img width="429" alt="Scherm­afbeelding 2024-04-01 om 19 45 15" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/75413405-fd72-44b9-8447-fad5fa9ddc0f">
 
 
