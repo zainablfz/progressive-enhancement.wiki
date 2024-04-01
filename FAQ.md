@@ -14,11 +14,11 @@ De core functionaliteit is het in- en uitklappen van een element om meer informa
 
 Voor de core HTML van dit component heb ik het `details` element gebruikt met daarin `summary` en de gegeven tekst.
 
+<img width="1400" alt="Scherm­afbeelding 2024-04-01 om 17 54 31" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/f45c86cc-6968-4a80-af47-e5f99665e3b1">
+
 ## 3.1 HTML Test
 
 **Test deze HTML versie op verschillende browsers en devices:**
-
-<img width="1400" alt="Scherm­afbeelding 2024-04-01 om 17 54 31" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/f45c86cc-6968-4a80-af47-e5f99665e3b1">
 
 
 # 5. CSS
