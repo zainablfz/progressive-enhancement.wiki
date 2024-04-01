@@ -8,7 +8,8 @@ De core functionaliteit is het in- en uitklappen van een element om meer informa
 
 **Schets het component en de interactie**
 
-// FOTO
+<img width="700" alt="Scherm­afbeelding 2024-04-01 om 22 44 40" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/cce92aa2-7fc4-4007-9679-57a695b34696">
+
 
 # 3. Core functionality: HTML
 
