@@ -101,3 +101,6 @@ Als enhancement heb ik hier de scroll-snap-type toegevoegd voor een betere scrol
 
 ## 7 Enhanced Test
 
+In mijn browser wordt de scrollbar alsnog getoond, omdat mijn browserversie te oud is (oops 😵‍💫), dit is niet erg, omdat de carrousel het nog doet en ik de inhoud kan lezen (core functionality).
+
+<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 18 34 13" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/fa79656a-ddff-4660-be12-a6d8a4b47056">
