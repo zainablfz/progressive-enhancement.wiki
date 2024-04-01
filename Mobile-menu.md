@@ -144,6 +144,8 @@ nav:target + main {
 
 ## 7 Enhanced Test
 
+Ik heb de FAQ op verschillende (oude) browsers getest, waarbij het bij allebei de content goed laat zien. De CSS verschilt bij beide zoals de buttons anders worden weergegeven, maar dit is niet erg.
+
 ### Samsung Galaxy Tab S5
 <img width="362" alt="Scherm­afbeelding 2024-04-01 om 19 46 28" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/a877b2a0-40f8-4419-8c06-3eaee2097da7">
 
