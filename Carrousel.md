@@ -51,7 +51,7 @@ Aan de hand van Krijn's workshop hebben wij de html opgedeeld in een `<section>`
 
 **Test deze HTML versie op verschillende browsers en devices:**
 
-Ik heb de HTML getest op verschillende browsers en dit zag er uit zoals het zou moeten.
+Ik heb de HTML getest op verschillende browsers en dit zag er uit zoals het hoort.
 
 # 5. CSS
 
