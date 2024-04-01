@@ -144,8 +144,13 @@ nav:target + main {
 
 ## 7 Enhanced Test
 
+### Samsung Galaxy Tab S5
 <img width="362" alt="Scherm­afbeelding 2024-04-01 om 19 46 28" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/a877b2a0-40f8-4419-8c06-3eaee2097da7">
+
+### Firefox (v11.5)
 <img width="844" alt="Scherm­afbeelding 2024-04-01 om 19 46 39" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/27a11355-8476-43c5-8444-500da95ed156">
+
+### Windows XP | Firefox (v47.0)
 <img width="843" alt="Scherm­afbeelding 2024-04-01 om 19 46 49" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/a5b30bc7-5007-4b98-a13e-54fd10770cbe">
 
 
