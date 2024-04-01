@@ -83,9 +83,16 @@ Als enhancement heb ik de `summary` / `details[open]` een styling gegeven; `padd
 
 # 7 Enhanced Test
 
+Ik heb de FAQ op verschillende (oude) browsers getest, waarbij het bij allebei de content goed laat zien. De CSS verschilt bij beide zoals de buttons anders worden weergegeven, maar dit is niet erg.
 
+### Google Pixel 3 v9.0 \ Chrome
 <img width="375" alt="Scherm­afbeelding 2024-04-01 om 19 45 00" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/d585ee00-40f8-4340-ab7c-f83b13b25d62">
+
+***
+### Google Chrome (oude versie)
 <img width="983" alt="Scherm­afbeelding 2024-04-01 om 19 44 46" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/f138cc7f-72ab-4339-a9cd-186d3e4c1d8b">
+
+### Samsung Galaxy Tab S5
 <img width="429" alt="Scherm­afbeelding 2024-04-01 om 19 45 15" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/75413405-fd72-44b9-8447-fad5fa9ddc0f">
 
 
