@@ -1,12 +1,12 @@
 # 1. Beschrijving
 
-`Beschrijf in eigen woorden wat dit component is en wat de core functionaliteit is:`
+**Beschrijf in eigen woorden wat dit component is en wat de core functionaliteit is:**
 
 De core functionaliteit is het scrollen door een rij van articles of andere elementen. Als enhancements heb je bijvoorbeeld de scroll snap en de knoppen om de carrousel daarmee te besturen.
 
 # 2. Schets
 
-`Schets het component en de interactie`
+**Schets het component en de interactie**
 
 // FOTO
 
@@ -47,6 +47,10 @@ Aan de hand van Krijn's workshop hebben wij de html opgedeeld in een `<section>`
 ```
 
 ## 3.1 HTML Test
+
+**Test deze HTML versie op verschillende browsers en devices:**
+
+Ik heb de HTML getest in Firefox en dit zag er uit zoals het zou moeten.
 
 # 5. CSS
 
