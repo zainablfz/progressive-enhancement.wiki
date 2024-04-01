@@ -1,9 +1,50 @@
-
 # 1. Beschrijving
+
+`Beschrijf in eigen woorden wat dit component is en wat de core functionaliteit is:`
+
+De core functionaliteit is het scrollen door een rij van articles of andere elementen. Als enhancements heb je bijvoorbeeld de scroll snap en de knoppen om de carrousel daarmee te besturen.
 
 # 2. Schets
 
+`Schets het component en de interactie`
+
+// FOTO
+
 # 3. Core functionality: HTML
+
+Aan de hand van Krijn's workshop hebben wij de html opgedeeld in een `<section>` met `<article>'s` met daarin `<blockquotes>`. 
+
+``` HTML
+
+<section>
+	<article>
+		<blockquote>“Websites leren bouwen, én praktijkervaring opdoen?”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“FDND is de enige HBO-opleiding voor Frontend Development in Nederland, in twee jaar stomen wij jou klaar voor het werkveld”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“Je werkt bij ons aan échte projecten voor échte opdrachtgevers”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“In het studiomodel werken studenten onder begeleiding van coaches en experts uit het vakgebied aan praktijkgerichte opdrachten”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“Bij FDND leer je websites bouwen en andere belangrijke skills die jij in de praktijk toe kan passen”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“Een Associate degree-opleiding is een tweejarige hbo-opleiding op niveau 5”</blockquote>
+	</article>
+</section>
+<button>Vorige</button>
+<button>Volgende</button>
+
+```
 
 ## 3.1 HTML Test
 
