@@ -8,7 +8,8 @@ De core functionaliteit is het scrollen door een rij van articles of andere elem
 
 **Schets het component en de interactie**
 
-// FOTO
+<img width="700" alt="Scherm­afbeelding 2024-04-01 om 22 44 50" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/b2653232-e8c8-4f62-a1d3-98e6288dde0b">
+
 
 # 3. Core functionality: HTML
 
