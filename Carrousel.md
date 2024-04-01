@@ -4,7 +4,7 @@
 
 # 3. Core functionality: HTML
 
-# 3.1 HTML Test
+## 3.1 HTML Test
 
 # 5. CSS
 
