@@ -8,7 +8,8 @@ De core functionaliteit is het in en uit kunnen klappen van een hamburger menu.
 
 **Schets het component en de interactie**
 
-// FOTO
+<img width="700" alt="Scherm­afbeelding 2024-04-01 om 22 44 31" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/6c029746-d871-421e-891c-52f35e918e4c">
+
 
 # 3. Core functionality: HTML
 
