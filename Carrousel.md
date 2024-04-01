@@ -85,7 +85,9 @@ section {
 ## 5.1 CSS Test
 
 Ik heb hier een test gedaan om te kijken of de browser de CSS van de browser zou laten zien, dit is wel het geval, al ziet het er niet mooi uit, maar wel acceptabel
-<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 22 15" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/dff16dd1-5b92-4443-a448-497596683627">
+
+<img width="397" alt="Scherm­afbeelding 2024-04-01 om 19 40 14" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/b632a751-54c7-4f4c-9347-d770d43aa280">
+
 
 # 6 Progressive Enhancement
 
@@ -104,8 +106,7 @@ Als enhancement heb ik hier de scroll-snap-type toegevoegd voor een betere scrol
 
 In mijn browser wordt de scrollbar alsnog getoond, omdat mijn browserversie te oud is (oops 😵‍💫), dit is niet erg, omdat de carrousel het nog doet en ik de inhoud kan lezen (core functionality).
 
-<img width="1200" alt="Scherm­afbeelding 2024-04-01 om 18 37 06" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/60b833ee-5039-4eca-987a-40bb4103fc37">
+<img width="983" alt="Scherm­afbeelding 2024-04-01 om 19 40 46" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/d7034379-4336-4ff3-bedf-ef966e4a631a">
+<img width="983" alt="Scherm­afbeelding 2024-04-01 om 19 41 21" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/2ba6007d-ff22-47ad-8c2d-0d8126cdf24c">
+<img width="1169" alt="Scherm­afbeelding 2024-04-01 om 19 41 50" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/329e1b47-3657-4f75-98b9-b6907a241f87">
 
-<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 26 51" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/0ac3bc0d-22d5-480b-b576-85c8a8947f77">
-
-<img width="1440" alt="Scherm­afbeelding 2024-04-01 om 19 24 42" src="https://github.com/zainablfz/progressive-enhancement/assets/144009548/f98a4416-02ce-4b44-b5fd-ccdfade76248">
