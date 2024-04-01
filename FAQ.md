@@ -12,7 +12,7 @@ De core functionaliteit is het in- en uitklappen van een element om meer informa
 
 # 3. Core functionality: HTML
 
-Voor de core HTML van dit component heb ik het <details> element gebruikt met daarin <summary> en de gegeven tekst.
+Voor de core HTML van dit component heb ik het `details` element gebruikt met daarin `summary` en de gegeven tekst.
 
 ## 3.1 HTML Test
 
