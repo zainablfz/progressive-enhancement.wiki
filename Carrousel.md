@@ -2,7 +2,7 @@
 
 **Beschrijf in eigen woorden wat dit component is en wat de core functionaliteit is:**
 
-De core functionaliteit is het scrollen door een rij van articles of andere elementen. Als enhancements heb je bijvoorbeeld de scroll snap en de knoppen om de carrousel daarmee te besturen.
+De core functionaliteit is het scrollen door een rij van articles of andere elementen. 
 
 # 2. Schets
 
