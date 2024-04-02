@@ -2,7 +2,7 @@
 
 **Beschrijf in eigen woorden wat dit component is en wat de core functionaliteit is:**
 
-De core functionaliteit is het in- en uitklappen van een element om meer informatie te verkrijgen.
+De core functionaliteit is het in- en uitklappen van een element om meer informatie te verkrijgen bij de veelgestelde vragen.
 
 # 2. Schets
 
